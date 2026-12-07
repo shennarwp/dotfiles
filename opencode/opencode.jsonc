@@ -15,23 +15,13 @@
           "reasoning": true,
           "modalities": { "input": ["text"], "output": ["text"] }
         },
-        "ag/gemini-3.8-flash": {
-          "name": "Gemini 3.8 Flash",
+        "ag/gemini-4-hydrogen-medium": {
+          "name": "Gemini 4 Hydrogen Medium",
           "reasoning": true,
           "modalities": { "input": ["text"], "output": ["text"] }
         },
-        "ag/gemini-3.8-flash-low": {
-          "name": "Gemini 3.8 Flash Low",
-          "reasoning": true,
-          "modalities": { "input": ["text"], "output": ["text"] }
-        },
-        "ag/gemini-3.8-flash-medium": {
-          "name": "Gemini 3.8 Flash Medium",
-          "reasoning": true,
-          "modalities": { "input": ["text"], "output": ["text"] }
-        },
-        "ag/gemini-3.8-flash-high": {
-          "name": "Gemini 3.8 Flash High",
+        "ag/gemini-3-flash": {
+          "name": "Gemini 3 Flash",
           "reasoning": true,
           "modalities": { "input": ["text"], "output": ["text"] }
         },
