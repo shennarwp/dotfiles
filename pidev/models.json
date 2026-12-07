@@ -14,32 +14,16 @@
           "maxTokens": 32768
         },
         {
-          "id": "ag/gemini-3.8-flash",
-          "name": "Gemini 3.8 Flash",
+          "id": "ag/gemini-4-hydrogen-medium",
+          "name": "Gemini 4 Hydrogen Medium",
           "input": ["text"],
           "reasoning": true,
           "contextWindow": 1048576,
           "maxTokens": 65536
         },
         {
-          "id": "ag/gemini-3.8-flash-low",
-          "name": "Gemini 3.8 Flash Low",
-          "input": ["text"],
-          "reasoning": true,
-          "contextWindow": 1048576,
-          "maxTokens": 65536
-        },
-        {
-          "id": "ag/gemini-3.8-flash-medium",
-          "name": "Gemini 3.8 Flash Medium",
-          "input": ["text"],
-          "reasoning": true,
-          "contextWindow": 1048576,
-          "maxTokens": 65536
-        },
-        {
-          "id": "ag/gemini-3.8-flash-high",
-          "name": "Gemini 3.8 Flash High",
+          "id": "ag/gemini-3-flash",
+          "name": "Gemini 3 Flash",
           "input": ["text"],
           "reasoning": true,
           "contextWindow": 1048576,
