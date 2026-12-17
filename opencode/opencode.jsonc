@@ -129,6 +129,11 @@
           "name": "GLM-5",
           "reasoning": true,
           "modalities": { "input": ["text"], "output": ["text"] }
+        },
+        "openrouter/~z-ai/glm-latest:free": {
+          "name": "GLM Latest Free",
+          "reasoning": true,
+          "modalities": { "input": ["text"], "output": ["text"] }
         }
       }
     }
