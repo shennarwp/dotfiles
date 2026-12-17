@@ -178,6 +178,14 @@
           "reasoning": true,
           "contextWindow": 128000,
           "maxTokens": 65536
+        },
+        {
+          "id": "openrouter/~z-ai/glm-latest:free",
+          "name": "GLM Latest Free",
+          "input": ["text"],
+          "reasoning": true,
+          "contextWindow": 128000,
+          "maxTokens": 65536
         }
       ]
     }
